@@ -4,10 +4,10 @@ Code, queries, and results for the senior research project **"Comparative Perfor
 
 **Research question:** How do MongoDB and MySQL compare in performance when querying NYC ACRIS property records as data size and query complexity grow?
 
-**Author:** [Your name] ([your e-mail])  |  **Mentor:** [Instructor name]
+**Author**: Sami Ilyas sam.ilyas120@gmail.com  |  **Mentor**: Dr. Dancik
 
 ## Dataset
-NYC Open Data, *ACRIS - Real Property Master*: [add dataset URL]
+NYC Open Data, *ACRIS - Real Property Master*: https://data.cityofnewyork.us/City-Government/ACRIS-Real-Property-Master/bnx9-e6tj/about_data
 The raw CSV (over 1 million rows) is **not** included because of its size. Download it from the link above.
 
 ## Method in brief
@@ -51,4 +51,4 @@ Full results are in `results/`. Total storage at full size: MySQL 168.8 MB, Mong
 MongoDB ran on a remote cluster and MySQL on a local PC; the two were timed differently; Q3 returned one fewer group in MySQL on the 1% and 10% tiers (cause not verified); one dataset and 5 runs.
 
 ## Use of AI
-Generative AI (Claude, Anthropic) was used to help write and debug queries and scripts and to draft parts of the paper. [Edit to match what you actually used.]
+Generative AI (Claude, Anthropic, MongoDB Built in AI tool, VSCODE AI Tool) was used to assist in configuring, writing, and debugging SQL, MongoDB queries, and Python for graphs show above.
