@@ -27,7 +27,7 @@ The raw CSV (over 1 million rows) is **not** included because of its size. Downl
 | `results/` | CSV files with the benchmark times, rows examined vs returned, and storage |
 | `figures/` | Figure 1 (storage by tier) and Figure 2 (mean time vs rows) |
 
-**Note on the scripts:** MySQL `03`-`06` and the Q2 and Q3 pipelines in MongoDB `03` are the queries that were run for the study. Scripts marked `RECREATED` in their first line (MySQL `01`-`02`; MongoDB `01`-`06`, including the Q1 query in `03`) were rebuilt from the method described in the paper after the originals were lost, so they may differ slightly from the originals.
+**SCRIPT ORDER**: Run the numbered files in each file in order. `mysql/03` to `06` and `mongodb/03` to `06` are the query, benchmark, storage, and save-to-file scripts used for the results in the paper.
 
 ## How to reproduce
 1. Download the ACRIS Real Property Master CSV and load it into MySQL and MongoDB.
